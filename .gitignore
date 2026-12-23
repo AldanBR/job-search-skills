@@ -1,0 +1,7 @@
+# Dados pessoais: nunca enviar
+perfil.md
+vagas.csv
+*.pdf
+*.doc
+*.docx
+.env
