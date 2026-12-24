@@ -55,3 +55,6 @@ As empresas consultadas ficam em `scripts/empresas.json`, dentro da skill. A lis
 
 ## Inspirações
 Ideias de fluxo e limites de mensagem vieram de [Murage](https://github.com/ferroxlabs/murage), [autopilot-jobsearch](https://github.com/madvil2/autopilot-jobsearch) e [JobPilot](https://github.com/suxrobgm/jobpilot). O texto das skills é próprio. A busca em sites de empresas usa o pacote [@chrisdothtml/job-scraper](https://www.npmjs.com/package/@chrisdothtml/job-scraper) (MIT).
+
+## Licença
+[MIT](LICENSE)
