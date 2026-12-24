@@ -6,7 +6,7 @@ description: Preenche e envia candidaturas na Candidatura simplificada do Linked
 # Easy Apply Helper
 
 ## Antes de começar
-1. Leia `~/busca-de-vagas/perfil.md` (respostas) e `vagas.csv`, na mesma pasta (histórico). Se o perfil faltar, pare e avise.
+1. Leia `~/busca-de-vagas/perfil.md` (respostas) e `vagas.csv`, na mesma pasta (histórico). Se o perfil faltar, pare e avise. Se só o `vagas.csv` faltar, crie-o nessa pasta, em UTF-8 com BOM, com a linha `empresa;vaga;fonte;link;contrato;nota;status;data;observacoes`, e avise. Nunca recrie nem sobrescreva um que já existe; se ele existir e não abrir, pare e avise.
 2. Use o Chrome do usuário (ferramentas `mcp__claude-in-chrome__*`, carregadas numa só chamada do ToolSearch, incluindo `file_upload`).
 
 ## Autorização para enviar

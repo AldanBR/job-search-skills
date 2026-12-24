@@ -6,7 +6,7 @@ description: Escreve mensagens curtas para recrutadores e RH, no idioma do recru
 # RH Introductor
 
 ## Antes de escrever
-1. Leia `~/busca-de-vagas/perfil.md` e, se a vaga já existir, a linha dela em `vagas.csv`, na mesma pasta.
+1. Leia `~/busca-de-vagas/perfil.md` e, se a vaga já existir, a linha dela em `vagas.csv`, na mesma pasta. Se o perfil faltar, pare e avise. Se só o `vagas.csv` faltar, crie-o nessa pasta, em UTF-8 com BOM, com a linha `empresa;vaga;fonte;link;contrato;nota;status;data;observacoes`, e avise. Nunca recrie nem sobrescreva um que já existe; se ele existir e não abrir, pare e avise.
 2. Identifique a **situação** (tabela abaixo), se é recrutador **interno** ou de **agência**, e o **idioma**, conforme a pessoa ou o post. Se o usuário não falar esse idioma (veja o perfil), responda em inglês.
 3. Se a vaga for restrita a países que não incluem o do perfil, não escreva pedindo exceção: avise.
 

@@ -50,6 +50,18 @@ As empresas consultadas ficam em `scripts/empresas.json`, dentro da skill. A lis
 - "Ache os testes de fit cultural no meu e-mail"
 - "A recrutadora me perguntou isto: ..."
 
+## Planilha
+As skills registram tudo em `~/busca-de-vagas/vagas.csv`, que abre no Excel. Se o arquivo não existir, elas criam. Feche-o no Excel antes de usar as skills, para não bloquear a gravação.
+
+## Qual modelo usar
+As skills usam o modelo ativo na sessão. Para trocar, use `/model` ou o seletor do aplicativo. Sugestão, sem comparação formal entre modelos:
+
+| Skill | Modelo |
+|---|---|
+| `job-publi-scraper` | Sonnet: lê muitas páginas |
+| `rh-introductor` | Sonnet |
+| `easy-apply-helper` | O mais capaz do seu plano: envia dados em seu nome |
+
 ## Privacidade
 `perfil.md`, `vagas.csv` e `fit-cultural.md` têm dados pessoais. O `.gitignore` já os bloqueia; não os envie para o repositório.
 

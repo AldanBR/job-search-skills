@@ -8,7 +8,7 @@ description: Procura vagas novas compatíveis com o perfil do usuário em public
 Encontra vagas e entrega uma lista curta. **Não se candidata nem manda mensagem.**
 
 ## Antes de começar
-1. Leia `~/busca-de-vagas/perfil.md` (critérios) e `vagas.csv`, na mesma pasta (histórico). Se faltar algum, avise e pergunte; não invente critérios.
+1. Leia `~/busca-de-vagas/perfil.md` (critérios) e `vagas.csv`, na mesma pasta (histórico). Se o perfil faltar, avise e pergunte; não invente critérios. Se só o `vagas.csv` faltar, crie-o nessa pasta, em UTF-8 com BOM, com a linha `empresa;vaga;fonte;link;contrato;nota;status;data;observacoes`, e avise. Nunca recrie nem sobrescreva um que já existe; se ele existir e não abrir, pare e avise.
 2. Use o Chrome do usuário (ferramentas `mcp__claude-in-chrome__*`, carregadas numa só chamada do ToolSearch). Se estiver desconectado, peça para reconectar.
 3. Trabalhe em aba nova e feche as suas ao terminar.
 
