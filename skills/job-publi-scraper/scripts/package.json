@@ -1,0 +1,1 @@
+{"name":"job-publi-scraper-tools","private":true,"type":"module","engines":{"node":">=22"},"dependencies":{"@chrisdothtml/job-scraper":"0.3.2"}}

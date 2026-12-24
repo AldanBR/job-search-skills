@@ -8,7 +8,7 @@ description: Escreve mensagens curtas para recrutadores e RH, no idioma do recru
 ## Antes de escrever
 1. Leia `~/busca-de-vagas/perfil.md` e, se a vaga já existir, a linha dela em `vagas.csv`, na mesma pasta.
 2. Identifique a **situação** (tabela abaixo), se é recrutador **interno** ou de **agência**, e o **idioma**, conforme a pessoa ou o post. Se o usuário não falar esse idioma (veja o perfil), responda em inglês.
-3. Se a vaga for restrita a países que não incluem o Brasil, não escreva pedindo exceção: avise.
+3. Se a vaga for restrita a países que não incluem o do perfil, não escreva pedindo exceção: avise.
 
 ## Limites
 | Tipo | Tamanho máximo |
@@ -34,12 +34,12 @@ Conte os caracteres da nota com uma ferramenta, não de cabeça. Os convites com
 - Só fatos do perfil. Se a pergunta tocar em algo que não está lá ou está em "Não afirmar", pergunte ao usuário antes. Se ele não conhecer o termo pelo nome, explique em uma frase para reconhecer se já usou.
 - Uma pergunta por mensagem.
 - Não ofereça pretensão salarial primeiro. Se perguntarem, use a faixa do perfil conforme o contrato.
-- Se a graduação estiver em andamento no perfil, nunca diga que está concluída.
+- Curso em andamento no perfil nunca é descrito como concluído.
 - Tom direto e humano. Sem "espero que esteja bem", elogio genérico, travessão, lista de tecnologias enorme ou bullets no LinkedIn.
 - Não invente contato em comum nem admiração pela empresa.
 
 ## Entrega
-Entregue o texto num bloco de código `text`, pronto para copiar, nunca em citação com `>`, que quebra ao colar. Abaixo, em até 3 linhas: o que você supôs e o que o usuário deve saber explicar se perguntarem. Se o idioma não for português, dê o sentido em uma linha.
+Entregue o texto num bloco de código `text`, pronto para copiar, nunca em citação com `>`, que quebra ao colar. Abaixo, em até 3 linhas: o que você supôs e o que o usuário deve saber explicar se perguntarem. Se não for o idioma do usuário, dê o sentido em uma linha.
 
 ## Envio
 - **Só envie depois do ok do usuário para o texto exato e o destinatário.** Se precisar encurtar ou mudar, mostre de novo.

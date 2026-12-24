@@ -1,7 +1,11 @@
 # Dados pessoais: nunca enviar
 perfil.md
 vagas.csv
+fit-cultural.md
+filtros.json
 *.pdf
 *.doc
 *.docx
 .env
+
+node_modules/

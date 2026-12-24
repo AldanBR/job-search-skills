@@ -1,0 +1,6 @@
+{
+  "cargos": ["devops", "devsecops", "sre", "site reliability", "platform engineer", "engenheiro de plataforma", "cloud engineer", "infraestrutura", "infrastructure engineer", "kubernetes", "mlops"],
+  "excluirCargos": ["estágio", "intern", "júnior", "junior", "jr", "sales", "marketing"],
+  "locais": ["Brasil", "Brazil", "LATAM", "Latin America", "América Latina", "South America", "Americas", "São Paulo"],
+  "pais": ["Brasil", "Brazil"]
+}

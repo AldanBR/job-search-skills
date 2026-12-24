@@ -16,9 +16,14 @@ Copie para `~/busca-de-vagas/perfil.md` e preencha. Só coloque fatos. Todos os 
 
 ## O que procura
 - Cargos: ...
+- Direção de carreira: áreas para onde quer migrar
 - Remoto, morando em: Brasil
 - PJ: de R$ 0 a R$ 0 por mês, disponibilidade ...
 - CLT: no mínimo R$ 0, disponibilidade ...
+
+## Termos de busca
+- vaga <cargo> remoto
+- hiring <cargo> LATAM remote
 
 ## Respostas padrão
 | Pergunta | Resposta |
@@ -33,6 +38,10 @@ Copie para `~/busca-de-vagas/perfil.md` e preencha. Só coloque fatos. Todos os 
 
 ## Experiência
 - **Empresa, cargo (mês/ano a mês/ano):** o que fez e com quais ferramentas
+
+## Testes de fit cultural
+- Como gosta de trabalhar: autonomia ou acompanhamento próximo, estabilidade ou mudança, trabalho em equipe ou individual
+- O que não aceita numa empresa: ...
 
 ## Não afirmar
 - Ferramentas que não conhece: não tem experiência
